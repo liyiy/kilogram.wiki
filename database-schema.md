@@ -10,11 +10,14 @@
 | updated_at  | datetime  | not null  |
 * index on username, unique: true
 * index on session_token, unique: true 
+## sessions 
+
 ## posts 
 |column name   | data type  | details  |    
 |---|---|---|
 |  id |integer   |not null, primary key   |     
-| image_url  |string   |not null, indexed   |     
+| image_url  |string   |not null, indexed   | 
+|description|text||    
 |poster_id   |integer   |not null, indexed, foreign key   |     
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
@@ -36,7 +39,8 @@
 |column name   | data type  | details  |    
 |---|---|---|
 |  id |integer   |not null, primary key   |  
-|body|text|not null   
+|body|text|not null   |
+|parent_comment_id| integer | |
 | user_id  |integer   |not null, indexed, foreign key   |     
 |post_id   |integer   |not null, indexed, foreign key   |     
 | created_at  | datetime  | not null  |

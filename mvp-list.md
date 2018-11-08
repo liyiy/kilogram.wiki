@@ -1,19 +1,19 @@
 ##  1. Hosting on Heroku 
-##   2. New account creation, login, and guest/demo login 
+##   2. New account creation, login, and guest/demo login (2 days)
 * Users can sign up, sign in, log out 
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (making posts & commenting)
-## 3. Posts 
-* Logged in users can create image posts 
-* Users can view and search up posts 
-* Logged in users can edit their own posts 
-## 4. Likes 
+## 3. Posts (2 days)
+* Logged in users can create a new post with an image and description 
+* Logged in users can edit or delete their own posts 
+## 4. Likes (1.5 days)
 * Logged in users can 'like' posts 
 * Like count is displayed for each post 
-## 5. Dashboard and profile 
-* Users have a private dashboard of other user's posts
+## 5. Feed and Profile (2 days)
+* Users have a private feed of posts from people they've followed
 * Users have a public profile of their own posts
-## 6. Search Users 
-* Users can search for other users through text to find that user's profile
-## 7. Production README 
+* Users can view the profiles of other users 
+## 6. User Search  (2 days)
+* Users can search for other users through a search bar to find that user's profile
+## 7. Production README (.5 days)
 

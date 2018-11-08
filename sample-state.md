@@ -44,13 +44,13 @@
          comments: {
            1: {
               id: 1,
-              description: "how's the shop in ba sing se?",
+              body: "how's the shop in ba sing se?",
               postId: 1,
               commenterId: 21
              },
            2: {
               id: 2,
-              description: "it's doing wonderfully!",
+              body: "it's doing wonderfully!",
               postId: 1,
               commenterId: 20,
               parentCommentId: 1

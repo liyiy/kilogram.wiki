@@ -24,21 +24,24 @@
               username: "iroh1"
               authoredPostIds: [1],
               likedPostIds: [1, 2],
-              authoredCommentIds: [2]
+              authoredCommentIds: [2],
+              followers: [21, 22]
              },
            21: {
               id: 21,
               username: "xXazulababyXx"
               authoredPostIds: [2],
               likedPostIds: [1, 2],
-              authoredCommentIds: [1]
+              authoredCommentIds: [1],
+              followerIds: [20, 22]
              },
            22: {
               id: 22,
               username: "MOMO"
               authoredPostIds: [],
               likedPostIds: [2],
-              authoredCommentIds: [3]
+              authoredCommentIds: [3],
+              followerIds: [20, 21]
              }
            },
          comments: {

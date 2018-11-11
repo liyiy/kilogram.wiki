@@ -9,8 +9,6 @@
 | updated_at  | datetime  | not null  |
 * index on username, unique: true
 * index on session_token, unique: true 
-## sessions 
-
 ## posts 
 |column name   | data type  | details  |    
 |---|---|---|

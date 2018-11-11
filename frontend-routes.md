@@ -12,11 +12,13 @@ Routes:
 * `/signup`
     * SessionForm 
 * `/feed`
-     * PostIndex - all posts from people user follows
+     * PostIndex - all posts from accounts user follows
        * PostIndexItem - individual post
          * CommentIndex - all comments for individual post
            * CommentIndexItem - individual comment for 
              * CommentForm - create new comment for post 
+* `/explore`
+    * PostIndex - all posts 
 * `/username`
     * ProfileComponent 
     * PostIndex 

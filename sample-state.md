@@ -25,7 +25,8 @@
               authoredPostIds: [1],
               likedPostIds: [1, 2],
               authoredCommentIds: [2],
-              followers: [21, 22]
+              followerIds: [21, 22],
+              followingIds: [21, 22]
              },
            21: {
               id: 21,
@@ -33,7 +34,8 @@
               authoredPostIds: [2],
               likedPostIds: [1, 2],
               authoredCommentIds: [1],
-              followerIds: [20, 22]
+              followerIds: [20, 22],
+              followingIds: [20, 22]
              },
            22: {
               id: 22,
@@ -41,7 +43,8 @@
               authoredPostIds: [],
               likedPostIds: [2],
               authoredCommentIds: [3],
-              followerIds: [20, 21]
+              followerIds: [20, 21],
+              followingIds: [20, 21]
              }
            },
          comments: {
@@ -49,20 +52,25 @@
               id: 1,
               body: "how's the shop in ba sing se?",
               postId: 1,
-              commenterId: 21
+              commenterId: 21,
+              childrenCommentIds: [2],
+              parentCommentId: 
              },
            2: {
               id: 2,
               body: "it's doing wonderfully!",
               postId: 1,
               commenterId: 20,
-              parentCommentId: 1
+              parentCommentId: 1,
+              childrenCommentIds: []
              },
            3: {
               id: 3,
               description: "brrrrarrrrrprrrr",
               postId: 2,
-              commenterId: 22
+              commenterId: 22,
+              parentCommentId: [],
+              childrenCommentIds: []
              }
            }
           },

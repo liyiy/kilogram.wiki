@@ -3,8 +3,7 @@
 
 ## API Endpoints 
 ### `users`
-* `GET /api/users` - returns information of all users 
-* `GET /api/users/:id - returns information for single user 
+* `GET /api/users/:id` - returns information for single user 
 * `POST /api/users` - create new user 
 ### `session`
 * `POST /api/session` - log in 
@@ -19,11 +18,13 @@
 * `GET /api/posts/:id/comments` - returns relevant comments for post
 * `GET /api/posts/:id/comments/:id` - returns comment 
 * `POST /api/posts/:id/comments` - creates a comment 
-* `PATCH /api/posts/:id/comments/:id` - edit a comment 
-* `DELETE /api/posts/:id/comments/:id` - remove a comment
+* `PATCH /api/posts/:postid/comments/:commentid` - edit a comment 
+* `DELETE /api/posts/:postid/comments/:commentid` - remove a comment
 ### `likes` 
 * `POST /api/posts/:post_id/likes` - like a post 
 * `DELETE /api/posts/:post_id/likes` - unlike a post 
+* `POST /api/comments/:comment_id/likes` - like a comment
+* `DELETE /api/comments/:comment_id/likes` - unlike a comment 
 ### `follows`
 * `POST /api/users/:user_id/follows`- follow a user 
 * `DELETE /api/users/:user_id/follows` - unfollow a user 

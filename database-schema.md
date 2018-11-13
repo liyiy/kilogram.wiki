@@ -24,14 +24,12 @@
 |column name   | data type  | details  |    
 |---|---|---|
 |  id |integer   |not null, primary key   |     
-| user_id  |integer   |not null, indexed, foreign key   |     
-|post_id   |integer   |not null, indexed, foreign key   |     
+| likeable_type |string  |not null  |  
+|likeable_id| integer| not null, indexed|     
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
-* user_id references users 
-* post_id references posts 
-* index on [:post_id, :user_id], unique: true 
-* index on :user_id, unique: true 
+* likeable id refers to post or comment like id number
+* differentiated with likeable type that is either type "post" or "comment"
 ## comments  
 |column name   | data type  | details  |    
 |---|---|---|
